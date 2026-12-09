@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arquitectura de Aplicaciones Móviles</title>
+<meta name="description" content="Arquitectura de Aplicaciones Móviles I y II: patrones MVC y MVVM, integración de servicios, multiplataforma, manejo de estado, persistencia, autenticación, seguridad y despliegue, con ejemplos interactivos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-c="1">
+<header class="hero">
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <p class="kicker">Docente: Ingeniero de Software Andrés Felipe Osorio Quintero</p>
+  <h1>Arquitectura de Aplicaciones Móviles</h1>
+  <p class="lead">Aprende a organizar, conectar, proteger y publicar aplicaciones móviles que crezcan sin desordenarse. Elige un curso, abre cada módulo y prueba los ejemplos interactivos.</p>
+  <pre id="code" class="code" aria-hidden="true"></pre>
+  <div class="hero-tools">
+    <a id="yt" class="yt" href="https://www.youtube.com/@TecnicosUdeCaldas" target="_blank" rel="noopener">Visita mis cursos completos</a>
+    <input id="buscar" type="search" placeholder="Buscar un tema (ej. MVVM, JWT, Keystore)" aria-label="Buscar tema">
+    <button id="abrirTodo" class="ghost" type="button">Abrir todo</button>
+    <button id="cerrarTodo" class="ghost" type="button">Cerrar todo</button>
+  </div>
+</header>
+<section class="cursos" aria-label="Cursos">
+  <button class="curso" type="button" data-c="1" aria-pressed="true"><small>Área 1</small>Arquitectura de Aplicaciones Móviles I</button>
+  <button class="curso" type="button" data-c="2" aria-pressed="false"><small>Área 2</small>Arquitectura de Aplicaciones Móviles II</button>
+</section>
+<main class="layout">
+  <nav id="menu" class="menu" aria-label="Módulos"></nav>
+  <section id="contenido" class="contenido" aria-live="polite"></section>
+</main>
+<footer class="foot">Arquitectura de Aplicaciones Móviles · Docente: Ingeniero de Software Andrés Felipe Osorio Quintero<br>
+<a href="https://www.youtube.com/@TecnicosUdeCaldas" target="_blank" rel="noopener">Canal de YouTube: Técnicos U de Caldas</a></footer>
+<script src="script.js"></script>
+</body>
+</html>
