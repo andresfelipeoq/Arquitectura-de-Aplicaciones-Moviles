@@ -2,6 +2,8 @@
 
 # Arquitectura de Aplicaciones Móviles
 
+https://andresfelipeoq.github.io/Arquitectura-de-Aplicaciones-Moviles/
+
 **Sitio web interactivo con dos áreas: Arquitectura de Aplicaciones Móviles I y Arquitectura de Aplicaciones Móviles II.**
 
 Docente: Ingeniero de Software Andrés Felipe Osorio Quintero
@@ -88,18 +90,3 @@ arquitectura-apps-moviles/
 └── README.md      Documentación
 ```
 
-## Editar el contenido
-
-El texto está en la constante `C` de `script.js`. Cada tema tiene esta forma, y el último valor, opcional, es el nombre de un ejemplo interactivo definido en `DEMOS`:
-
-```js
-L("Nombre del tema", "Qué es", "Cómo se aplica", "Por qué importa hacia el futuro", "nombreDelEjemplo")
-```
-
----
-
-<div align="center">
-
-*Una buena arquitectura es la que permite cambiar sin miedo.*
-
-</div>
